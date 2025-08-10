@@ -1,0 +1,19 @@
+:root {
+  --attribution-text: 1rem;
+  --attribution-color: #3e52a3;
+
+  --card-bg: #ffffff;
+  --prep-time-heading: #7b284f;
+  --sections-heading: #854632;
+  --h1: #302d2c;
+  --bg: #f3e6d8;
+
+  --headings: "Young Serif", serif;
+  --text: "Outfit", sans-serif;
+
+  --h-fw: 400;
+  --sub-h-fw-400: 400;
+  --sub-h-fw-00: 600;
+  --sub-h-fw-700: 700;
+}
+
