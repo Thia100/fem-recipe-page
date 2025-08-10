@@ -3,17 +3,129 @@
   --attribution-color: #3e52a3;
 
   --card-bg: #ffffff;
-  --prep-time-heading: #7b284f;
-  --sections-heading: #854632;
+  --preptime-heading-color: #7b284f;
+  --sections-heading-color: #854632;
   --h1: #302d2c;
   --bg: #f3e6d8;
+  --prep-bg:#fff5fa;
+  --text-color:	#5f574e;
+  --border:	#e4ded8;
 
-  --headings: "Young Serif", serif;
+  --headings-ff: "Young Serif", serif;
   --text: "Outfit", sans-serif;
 
-  --h-fw: 400;
   --sub-h-fw-400: 400;
-  --sub-h-fw-00: 600;
+  --sub-h-fw-600: 600;
   --sub-h-fw-700: 700;
 }
 
+body{
+  background-color: var(--bg);
+  font-family: var(--text);
+  line-height: 1.5rem;
+  color: var(--text-color);
+}
+
+span{
+  font-weight: var(--sub-h-fw-700);
+}
+
+h2{
+  color: var(--sections-heading-color);
+  font-family: var(--headings-ff);
+  font-weight:var(--sub-h-fw-400) ;
+}
+
+
+h1{
+  font-weight: var(--sub-h-fw-400);
+  font-family: var(--headings-ff);
+  color: var(--h1);
+  font-size: 1.5rem;
+}
+
+main{
+  min-height: 100vh;
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+
+.container .recipe-card{
+  background: var(--card-bg);
+  /* sweet spots */
+  border-radius: 16px;
+  padding: 35px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.container .recipe-card img{
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  padding: 0;
+} 
+
+
+
+
+.preparation{
+  background: var(--prep-bg);
+  padding: 2px ;
+  border-radius: 10px;
+}
+
+.prep-heading{
+  color: var(--preptime-heading-color);
+  /* you could change this */
+  font-weight: var(--sub-h-fw-700);
+
+  font-size: 1.2rem;
+  padding-left: 34px;
+}
+
+.preparation ul li{
+  line-height: 2rem;
+}
+
+ ul {
+  list-style: none;
+}
+.preparation li::before{
+  content: "•";
+  color: var(--preptime-heading-color);
+  margin-right: 10px;
+}
+
+.ingredients li::before {
+  content: "•";
+  color: var(--sections-heading-color);
+  margin-right: 10px;
+}
+
+.instructions ol li::marker{
+  color: var(--sections-heading-color);
+  font-weight: var(--sub-h-fw-700);
+}
+
+
+
+.table-content{
+  border-collapse: collapse;
+  margin: 25px 0;
+  width: 100%;
+}
+.table-content td{
+  padding: 12px;
+}
+
+.table-content tbody tr{
+  border-bottom: 1px solid 	var(--border);
+}
